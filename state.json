@@ -1,6 +1,6 @@
 {
-  "yilan": false,
+  "yilan": true,
   "mai": true,
-  "chongjiu": true,
-  "jiuzui": false
+  "chongjiu": false,
+  "jiuzui": true
 }
